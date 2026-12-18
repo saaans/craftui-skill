@@ -1,8 +1,35 @@
+<div align="center">
+
 # craftui skill
 
-Design systems your AI agent can't drift from. This is the free **Starter** edition of
-[craftui.design](https://craftui.design): 3 themes with AI rule files, a Shadcn UI kit, Decoration Kit presets
-with hero code, and `craftui check`, packaged as an agent skill.
+Design systems your AI agent can't drift from.
+
+<a href="https://craftui.design"><img src="https://img.shields.io/badge/website-craftui.design-24292f?style=flat" alt="craftui.design" /></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat&amp;logo=github&amp;logoColor=white" alt="MIT License" /></a>
+<a href="https://craftui.design/changelog"><img src="https://img.shields.io/badge/changelog-view-24292f?style=flat" alt="Changelog" /></a>
+
+</div>
+
+The free **Starter** edition of [craftui.design](https://craftui.design): 3 themes with AI rule files, a Shadcn UI
+kit, Decoration Kit presets with hero code, and `craftui check`, packaged as an agent skill.
+
+## Decoration presets
+
+Hero + closing CTA reference code ships for every preset below. Your agent picks the one that
+fits the brief, then swaps in your copy, product screen and photos.
+
+<p align="center">
+  <img src="assets/presets/gallery-wall-studio.webp" width="49%" alt="Studio preset on Gallery Wall: Photographer, hotel, food, property: the photo is the product." />
+  <img src="assets/presets/gallery-wall-catalog.webp" width="49%" alt="Catalog preset on Gallery Wall: Studio, editorial or premium tool that needs structure without colour." /><br />
+  <img src="assets/presets/eggshell-studio-grid.webp" width="49%" alt="Grid preset on Eggshell Studio: Product that sells precision." />
+  <img src="assets/presets/eggshell-studio-people.webp" width="49%" alt="People preset on Eggshell Studio: Service where people are part of the value; needs a real photo." /><br />
+  <img src="assets/presets/obsidian-rail-construction.webp" width="49%" alt="Construction preset on Obsidian Rail: Operations or engineering tool with a concrete moment to tell." />
+  <img src="assets/presets/obsidian-rail-grid.webp" width="49%" alt="Grid preset on Obsidian Rail: Product that sells precision." /><br />
+</p>
+
+<p align="center"><b>Gallery Wall</b>: Studio · Catalog &nbsp;|&nbsp; <b>Eggshell Studio</b>: Grid · People &nbsp;|&nbsp; <b>Obsidian Rail</b>: Construction · Grid</p>
+
+<sub>Rendered from the preset files in this repo with sample copy. People and place photos are samples; replace them before launch.</sub>
 
 ## Install
 
