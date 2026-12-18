@@ -1,0 +1,278 @@
+/* globals.css - craftui.design Rule Pack v2.1 (Gallery Wall · Gallery Minimal) */
+/* Drop into src/app/globals.css (Next.js App Router + Tailwind CSS v4) */
+
+@import "tailwindcss";
+
+:root {
+  /* Layer 1: Color & Surface Tokens */
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --border: #F0F0F0;
+  --text: #000000;
+  --muted: #878787;
+  --accent: #000000;
+  --accent-foreground: #FFFFFF;
+  --status-bg: #FFFFFF;
+
+  /* Layer 1: Shape, Typography & Imagery Tokens */
+  --radius-card: 14px;
+  --radius-btn: 9999px;
+  --radius-input: 10px;
+  --image-radius: 14px;
+  --image-ratio: 3 / 2;
+  --image-treatment: natural;
+  --font-heading: var(--font-lora), Georgia, serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  /* Layer 1: Motion Tokens - Smooth, Subtle, Cantik (Gallery Minimal) */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);       /* enter, reveal */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);   /* move, hover */
+  --dur-micro: 160ms;                              /* hover, press */
+  --dur-small: 280ms;                              /* accordion, menu, underline */
+  --dur-reveal: 640ms;                             /* section & heading reveal */
+  --dur-hero: 900ms;                               /* hero visual entrance */
+  --blur: 8px;                                     /* initial reveal blur (max 12px) */
+  --rise: 14px;                                    /* initial reveal rise (max 24px) */
+  --stagger: 60ms;                                 /* stagger delay (max 6 items) */
+
+  /* Shadcn UI Semantic Aliases */
+  --background: var(--bg);
+  --foreground: var(--text);
+  --card: var(--surface);
+  --card-foreground: var(--text);
+  --primary: var(--accent);
+  --primary-foreground: var(--accent-foreground);
+  --secondary: #F6F6F6;
+  --secondary-foreground: var(--text);
+  --muted-bg: #878787;
+  --muted-foreground: var(--muted);
+  --input: var(--border);
+  --ring: var(--accent);
+  --radius: var(--radius-card);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--text);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--text);
+  --color-primary: var(--accent);
+  --color-primary-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
+  --font-mono: var(--font-mono);
+}
+
+/* Official Lenis CSS guard: prevents browser scroll-behavior from fighting Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Native CSS smooth-scroll fallback ONLY when Lenis is NOT active */
+html:not(.lenis) {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-variant-numeric: lining-nums;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Prevent orphan words without manual <br> or <span class="line"> hacks */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
+}
+
+/* Baseline Reveal & Micro-Interaction Primitives */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(var(--rise));
+  filter: blur(var(--blur));
+  transition:
+    opacity var(--dur-reveal) var(--ease-out),
+    transform var(--dur-reveal) var(--ease-out),
+    filter var(--dur-reveal) var(--ease-out);
+  transition-delay: calc(var(--i, 0) * var(--stagger));
+}
+[data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.btn .arrow {
+  transition: transform var(--dur-micro) var(--ease-in-out);
+}
+.btn:hover .arrow {
+  transform: translateX(3px);
+}
+.btn:active {
+  transform: scale(0.97);
+  transition-duration: 80ms;
+}
+
+.link-draw {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size var(--dur-small) var(--ease-in-out);
+}
+.link-draw:hover {
+  background-size: 100% 1px;
+}
+
+/* Chart & Live Data Motion Primitives */
+.chart-line {
+  stroke-dasharray: var(--len);
+  stroke-dashoffset: var(--len);
+  transition: stroke-dashoffset 900ms var(--ease-out);
+}
+.chart.is-in .chart-line {
+  stroke-dashoffset: 0;
+}
+.chart-bar {
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 600ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 30ms);
+}
+.chart.is-in .chart-bar {
+  transform: scaleY(1);
+}
+.cell-updated {
+  animation: craftui-cell-flash 1.2s var(--ease-out);
+}
+@keyframes craftui-cell-flash {
+  from { background-color: var(--status-bg); }
+  to { background-color: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root {
+  --decor: #000000;
+  --dk-container: 1360px;
+  --dk-gutter: 80px;
+  --dk-hi: rgba(255,255,255,.55);
+  --dk-lo: rgba(0,0,0,.07);
+  --dk-strength: 30%;
+  --dk-grain-blend: multiply;
+  --dk-band: 50%;
+  --dk-rays-opacity: .9;
+}
+
+/* Decoration Kit: base */
+.dk-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.dk-field {
+  --dk-cell: 80px;
+  --dk-x: max(var(--dk-gutter, var(--page-gutter, 24px)), calc((100% - var(--dk-container, var(--container-max, 1200px))) / 2));
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.dk-field::before,
+.dk-field::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+/* One grain layer per page at most: put .dk-grain on the page wrapper only. */
+.dk-grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: .05;
+  mix-blend-mode: var(--dk-grain-blend, multiply);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Field: construction lines (meaning: design, engineering). Container edges + a sparse ruler. */
+.dk-field--rule::before {
+  top: 0;
+  bottom: 0;
+  left: var(--dk-x);
+  right: var(--dk-x);
+  border-inline: 1px solid var(--border);
+}
+.dk-field--rule::after {
+  top: var(--dk-rule-top, 0);
+  left: var(--dk-x);
+  right: var(--dk-x);
+  height: 12px;
+  opacity: .5;
+  background:
+    linear-gradient(90deg, var(--muted) 1px, transparent 1px) 0 0 / 200px 12px repeat-x,
+    linear-gradient(90deg, var(--muted) 1px, transparent 1px) 0 0 / 20px 6px repeat-x;
+}
+
+/* Headline: plain */
+.dk-h {
+  text-wrap: balance;
+}
+
+/* Headline: one serif phrase (the emotional promise) */
+.dk-h .dk-serif {
+  font-family: var(--dk-serif, var(--font-heading));
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.01em;
+}
+
+/* UI kit tokens: read by components/ui/shadcn and the craftui blocks */
+:root {
+  --radius-badge: 9999px;
+  --container-max: 1360px;
+  --page-gutter: 80px;
+  --section-py: 64px;
+  --lh-heading: 1.08;
+  --lh-body: 1.5;
+  --primary-bg: linear-gradient(#000000, #000000);
+  --primary-border: linear-gradient(#000000, #000000);
+  --muted-surface: #F6F6F6;
+  --badge-bg: #F6F6F6;
+  --badge-foreground: #000000;
+  --positive-bg: #FFFFFF;
+  --positive-foreground: #189E48;
+  --card-shadow: none;
+  --card-blur: none;
+  --motion-duration: 480ms;
+  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-enter-y: 10px;
+  --motion-enter-blur: 4px;
+}

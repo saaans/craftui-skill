@@ -1,0 +1,32 @@
+{
+  "name": "craftui",
+  "description": "craftui.design Free Starter: 3 design-system themes with AI rule files, a Shadcn UI kit, Decoration Kit presets and a slop checker, so agents build UI that stays on one system.",
+  "owner": {
+    "name": "Sandy Syahbana"
+  },
+  "plugins": [
+    {
+      "name": "craftui",
+      "version": "1.0.0",
+      "description": "craftui.design Free Starter: 3 design-system themes with AI rule files, a Shadcn UI kit, Decoration Kit presets and a slop checker, so agents build UI that stays on one system.",
+      "author": {
+        "name": "Sandy Syahbana"
+      },
+      "homepage": "https://craftui.design",
+      "repository": "https://github.com/saaans/craftui-skill",
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "design-system",
+        "shadcn",
+        "tailwind",
+        "frontend",
+        "ui"
+      ],
+      "skills": [
+        "./skills/craftui"
+      ],
+      "source": "./"
+    }
+  ]
+}
