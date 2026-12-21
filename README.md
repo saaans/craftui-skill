@@ -31,7 +31,17 @@ fits the brief, then swaps in your copy, product screen and photos.
 
 <sub>Rendered from the preset files in this repo with sample copy. People and place photos are samples; replace them before launch.</sub>
 
-## Install
+## Quick Start (Runnable Free Starter)
+
+Run the **Obsidian Rail + Pulse Metrics** Next.js + Tailwind CSS v4 + shadcn/ui starter locally in 2 minutes (full walkthrough at [craftui.design/start](https://craftui.design/start)):
+
+```sh
+npx degit saaans/craftui-skill/starter my-app && cd my-app && npm install && npm run dev
+```
+
+Then ask your AI agent (Claude Code, Cursor, Codex, or Antigravity) to add a `/billing` page linked from the sidebar and run `npm run check:slop`.
+
+## Install the Skill Only
 
 **npx (Claude Code, Codex, Cursor and other agents that read skills)**
 
@@ -70,6 +80,7 @@ starts the hero from a Decoration Kit preset and runs `craftui check` before it 
 | [Eggshell Studio](https://craftui.design/themes/eggshell-studio) | Light | Swiss International | Grid, People |
 | [Obsidian Rail](https://craftui.design/themes/obsidian-rail) | Dark | Data Instrument | Construction, Grid |
 
+- `starter/`: runnable Next.js 16 + Tailwind CSS v4 + shadcn/ui starter (Obsidian Rail + Pulse Metrics + Account & Billing Shell)
 - `skills/craftui/themes/<theme>/`: `CLAUDE.md`, `.cursorrules`, `style-guide.md`, `globals.css`, `craftui-theme.ts`, `presets/*.tsx`
 - `skills/craftui/ui-kit/`: the Shadcn primitives and helpers every craftui block imports
 - `skills/craftui/scripts/craftui-check.mjs`: finds generic AI patterns in your code
