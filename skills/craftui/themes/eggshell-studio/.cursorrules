@@ -157,7 +157,7 @@ Hotlink as `https://images.unsplash.com/<path>?w=1600&q=80&auto=format` (add `&f
 - Reserve Violet Spark (#0447FF) and Ember Orange (#FF4704) strictly for product visuals/artwork - never UI chrome or buttons
 
 ## DECORATION KIT: HERO FIELD, HEADLINE TREATMENT, PRODUCT PROOF
-Decoration is optional and must carry meaning. The classes for this theme's allowed variants are already in `globals.css` (`.dk-section`, `.dk-field--*`, `.dk-h`). Never write your own gradient, glow or pattern backgrounds.
+Decoration is on by default. Unless the brief asks for a quiet, minimal or plain page, the hero and the closing CTA carry a visible field: anything except `none` and `rule` (`rule` is hairlines only and reads as plain). Do not ask the user to pick; choose from the brief. Visible fields for this theme: grid, panel. Every choice must carry meaning. The classes for this theme's allowed variants are already in `globals.css` (`.dk-section`, `.dk-field--*`, `.dk-h`). Never write your own gradient, glow or pattern backgrounds.
 
 **Theme default:** field=grid · headline=plain · proof=window · layout=split
 **Allowed fields:** none, grid, panel
@@ -175,9 +175,9 @@ Decoration is optional and must carry meaning. The classes for this theme's allo
 3. **Field** (from the brief). Busy proofs (phone, photo-cards) only take calm fields (none, grid, panel):
    - Technical, developer, security, precision → `grid`
    - Consumer, personal finance, calm and trust → `panel`
-   - Premium, editorial, strong brand voice → `none`
+   - Premium, editorial, strong brand voice → `panel`, `none`
 4. **Layout:** `center` for wide proofs (window, panel); `split` for tall proofs (phone, portrait photo) or a narrative headline.
-5. **Meaning test:** finish "this is here because the product/brief is ___" for each choice. If you cannot, use the theme default or `none`.
+5. **Meaning test:** finish "this is here because the product/brief is ___" for each choice. If you cannot, use the theme default (`none` or `rule` only when the brief asks for a quiet page).
 6. **Write the reason** as one comment directly above the hero:
    `{/* decoration: field=<id> (<why, from the brief>) · headline=<id> (<why>) · proof=<id> (<why>) · layout=<id> */}`
 
@@ -207,7 +207,7 @@ Decoration is optional and must carry meaning. The classes for this theme's allo
 - Lit cells: `<i className="dk-cell" style={{ "--c": col, "--r": row }} />` per real data point · Mosaic: `<i style={{ "--v": height }} />` per column · Photo field: `<img>` inside the field, real photo only.
 
 ### Presets for this theme (reference code included)
-Pick the preset whose "fits" matches the brief, then start the hero and the closing CTA from its file instead of writing them from scratch. Keep its field, headline treatment, proof type and layout; replace all copy, proof content and sample photos. If no preset fits, build from the theme default with the rules above.
+Pick the preset whose "fits" matches the brief (prefer one with a visible field unless the brief asks for a quiet page), then start the hero and the closing CTA from its file instead of writing them from scratch. Keep its field, headline treatment, proof type and layout; replace all copy, proof content and sample photos. If no preset fits, build from the theme default with the rules above.
 - **Grid** (field=grid · headline=two-tone · proof=window · layout=center): Product that sells precision. → `src/components/craftui/presets/grid.tsx`
 - **People** (field=panel · headline=plain · proof=photo-cards · layout=split): Service where people are part of the value; needs a real photo. → `src/components/craftui/presets/people.tsx`
 - This Free Starter pack includes 2 of 6 presets for this theme. Stay inside the allowed lists above; do not recreate other combinations by hand.

@@ -149,7 +149,7 @@ Hotlink as `https://images.unsplash.com/<path>?w=1600&q=80&auto=format` (add `&f
 - Reserve #189E48 strictly for the tiny live availability dot and capacity text - never filled buttons or decorative blocks
 
 ## DECORATION KIT: HERO FIELD, HEADLINE TREATMENT, PRODUCT PROOF
-Decoration is optional and must carry meaning. The classes for this theme's allowed variants are already in `globals.css` (`.dk-section`, `.dk-field--*`, `.dk-h`). Never write your own gradient, glow or pattern backgrounds.
+This theme has no visible field, so the headline treatment carries the decoration. Every choice must carry meaning. The classes for this theme's allowed variants are already in `globals.css` (`.dk-section`, `.dk-field--*`, `.dk-h`). Never write your own gradient, glow or pattern backgrounds.
 
 **Theme default:** field=none · headline=plain · proof=photo-hero · layout=center
 **Allowed fields:** none, rule
@@ -169,7 +169,7 @@ Decoration is optional and must carry meaning. The classes for this theme's allo
    - Technical, developer, security, precision → `rule`
    - Premium, editorial, strong brand voice → `none`
 4. **Layout:** `center` for wide proofs (window, panel); `split` for tall proofs (phone, portrait photo) or a narrative headline.
-5. **Meaning test:** finish "this is here because the product/brief is ___" for each choice. If you cannot, use the theme default or `none`.
+5. **Meaning test:** finish "this is here because the product/brief is ___" for each choice. If you cannot, use the theme default (`none` or `rule` only when the brief asks for a quiet page).
 6. **Write the reason** as one comment directly above the hero:
    `{/* decoration: field=<id> (<why, from the brief>) · headline=<id> (<why>) · proof=<id> (<why>) · layout=<id> */}`
 
@@ -198,7 +198,7 @@ Decoration is optional and must carry meaning. The classes for this theme's allo
 - Lit cells: `<i className="dk-cell" style={{ "--c": col, "--r": row }} />` per real data point · Mosaic: `<i style={{ "--v": height }} />` per column · Photo field: `<img>` inside the field, real photo only.
 
 ### Presets for this theme (reference code included)
-Pick the preset whose "fits" matches the brief, then start the hero and the closing CTA from its file instead of writing them from scratch. Keep its field, headline treatment, proof type and layout; replace all copy, proof content and sample photos. If no preset fits, build from the theme default with the rules above.
+Pick the preset whose "fits" matches the brief (prefer one with a visible field unless the brief asks for a quiet page), then start the hero and the closing CTA from its file instead of writing them from scratch. Keep its field, headline treatment, proof type and layout; replace all copy, proof content and sample photos. If no preset fits, build from the theme default with the rules above.
 - **Studio** (field=none · headline=serif · proof=photo-hero · layout=center): Photographer, hotel, food, property: the photo is the product. → `src/components/craftui/presets/studio.tsx`
 - **Catalog** (field=rule · headline=serif · proof=window · layout=center): Studio, editorial or premium tool that needs structure without colour. → `src/components/craftui/presets/catalog.tsx`
 - This Free Starter pack includes 2 of 5 presets for this theme. Stay inside the allowed lists above; do not recreate other combinations by hand.
