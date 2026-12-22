@@ -23,11 +23,11 @@ fits the brief, then swaps in your copy, product screen and photos.
   <img src="assets/presets/gallery-wall-catalog.webp" width="49%" alt="Catalog preset on Gallery Wall: Studio, editorial or premium tool that needs structure without colour." /><br />
   <img src="assets/presets/eggshell-studio-grid.webp" width="49%" alt="Grid preset on Eggshell Studio: Product that sells precision." />
   <img src="assets/presets/eggshell-studio-people.webp" width="49%" alt="People preset on Eggshell Studio: Service where people are part of the value; needs a real photo." /><br />
-  <img src="assets/presets/obsidian-rail-construction.webp" width="49%" alt="Construction preset on Obsidian Rail: Operations or engineering tool with a concrete moment to tell." />
-  <img src="assets/presets/obsidian-rail-grid.webp" width="49%" alt="Grid preset on Obsidian Rail: Product that sells precision." /><br />
+  <img src="assets/presets/obsidian-rail-grid.webp" width="49%" alt="Grid preset on Obsidian Rail: Product that sells precision." />
+  <img src="assets/presets/obsidian-rail-notify.webp" width="49%" alt="Notify preset on Obsidian Rail: Product that alerts or reaches the user on their phone." /><br />
 </p>
 
-<p align="center"><b>Gallery Wall</b>: Studio · Catalog &nbsp;|&nbsp; <b>Eggshell Studio</b>: Grid · People &nbsp;|&nbsp; <b>Obsidian Rail</b>: Construction · Grid</p>
+<p align="center"><b>Gallery Wall</b>: Studio · Catalog &nbsp;|&nbsp; <b>Eggshell Studio</b>: Grid · People &nbsp;|&nbsp; <b>Obsidian Rail</b>: Grid · Notify</p>
 
 <sub>Rendered from the preset files in this repo with sample copy. People and place photos are samples; replace them before launch.</sub>
 
@@ -78,7 +78,7 @@ starts the hero from a Decoration Kit preset and runs `craftui check` before it 
 |---|---|---|---|
 | [Gallery Wall](https://craftui.design/themes/gallery-wall) | Light | Gallery Minimal | Studio, Catalog |
 | [Eggshell Studio](https://craftui.design/themes/eggshell-studio) | Light | Swiss International | Grid, People |
-| [Obsidian Rail](https://craftui.design/themes/obsidian-rail) | Dark | Data Instrument | Construction, Grid |
+| [Obsidian Rail](https://craftui.design/themes/obsidian-rail) | Dark | Data Instrument | Grid, Notify |
 
 - `starter/`: runnable Next.js 16 + Tailwind CSS v4 + shadcn/ui starter (Obsidian Rail + Pulse Metrics + Account & Billing Shell)
 - `skills/craftui/themes/<theme>/`: `CLAUDE.md`, `.cursorrules`, `style-guide.md`, `globals.css`, `craftui-theme.ts`, `presets/*.tsx`

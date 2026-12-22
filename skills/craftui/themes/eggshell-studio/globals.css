@@ -21,8 +21,8 @@
   --image-radius: 20px;
   --image-ratio: 16 / 10;
   --image-treatment: natural;
-  --font-heading: --font-schibsted;
-  --font-body: --font-dm-sans;
+  --font-heading: var(--font-schibsted);
+  --font-body: var(--font-dm-sans);
   --font-mono: var(--font-geist-mono), monospace;
 
   /* Layer 1: Motion Tokens - Smooth, Subtle, Cantik (Swiss International) */

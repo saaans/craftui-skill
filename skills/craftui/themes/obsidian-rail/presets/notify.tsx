@@ -1,18 +1,18 @@
 "use client";
 
 /**
- * Preset: Construction · craftui.design Decoration Kit · theme: Obsidian Rail
- * field=rule · headline=narrative · proof=window · layout=split
- * Fits: Operations or engineering tool with a concrete moment to tell.
+ * Preset: Notify · craftui.design Decoration Kit · theme: Obsidian Rail
+ * field=dots · headline=narrative · proof=phone · layout=split
+ * Fits: Product that alerts or reaches the user on their phone.
  *
  * Reference code. Keep the field, headline treatment, proof type and layout;
  * replace every line of copy, the proof content and the sample photos for the brief.
  * The closing CTA repeats the hero field (bookend rule): no other section gets a full field.
  * Needs globals.css, lib/craftui-theme.ts and the UI kit from the Download Pack.
  */
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Bell } from "lucide-react";
 import { ShadcnButton } from "@/components/ui/shadcn";
-import { LaptopFrame } from "@/components/ui/device-mockup";
+import { PhoneFrame } from "@/components/ui/device-mockup";
 import { craftTheme as t } from "@/lib/craftui-theme";
 
 const heading = {
@@ -27,18 +27,17 @@ const container = {
   paddingInline: "var(--dk-gutter, 24px)",
 };
 
-const ROWS = [
-  { name: "Invoice #2041", status: "Paid" },
-  { name: "Invoice #2042", status: "Due Fri" },
-  { name: "Invoice #2043", status: "Failed" },
-  { name: "Invoice #2044", status: "Draft" },
+const NOTIFICATIONS = [
+  { title: "Payment failed", body: "Invoice #2043 · card declined" },
+  { title: "Retry scheduled", body: "Tomorrow at 09:00" },
+  { title: "Paid", body: "Invoice #2041 · $1,240.00" },
 ];
 
-// decoration: field=rule · headline=narrative · proof=window · layout=split · replace with the reason from your brief
-export function ConstructionHero() {
+// decoration: field=dots · headline=narrative · proof=phone · layout=split · replace with the reason from your brief
+export function NotifyHero() {
   return (
     <section className="dk-section py-24 md:py-32" style={{ background: t.tokens.canvas, color: t.tokens.text }}>
-      <div className="dk-field dk-field--rule" aria-hidden="true" />
+      <div className="dk-field dk-field--dots" aria-hidden="true" />
       <div className="relative mx-auto" style={container}>
       <div className="grid items-center gap-12 md:grid-cols-2">
         <div className="text-left">
@@ -57,26 +56,29 @@ export function ConstructionHero() {
             <ShadcnButton size="lg" variant="outline">See how it works</ShadcnButton>
           </div>
         </div>
-        <LaptopFrame urlLabel="app.example.com" className="w-full">
-          <div className="grid gap-2 p-4 text-left text-sm">
-            {ROWS.map((row) => (
-              <div key={row.name} className="flex items-center justify-between border px-3 py-2" style={{ borderColor: t.tokens.border, borderRadius: t.shape.inputRadius, background: t.tokens.surface }}>
-                <span>{row.name}</span>
-                <span className="tabular-nums" style={{ color: t.tokens.muted }}>{row.status}</span>
+        <PhoneFrame className="mx-auto w-full max-w-[300px]">
+          <div className="grid gap-2 p-3 text-left text-sm">
+            {NOTIFICATIONS.map((n) => (
+              <div key={n.title} className="flex gap-3 border p-3" style={{ borderColor: t.tokens.border, borderRadius: t.shape.cardRadius, background: t.tokens.surface }}>
+                <Bell className="mt-0.5 size-4 shrink-0" style={{ color: t.tokens.accent }} aria-hidden="true" />
+                <div>
+                  <p className="font-medium">{n.title}</p>
+                  <p style={{ color: t.tokens.muted }}>{n.body}</p>
+                </div>
               </div>
             ))}
           </div>
-        </LaptopFrame>
+        </PhoneFrame>
       </div>
       </div>
     </section>
   );
 }
 
-export function ConstructionClosingCta() {
+export function NotifyClosingCta() {
   return (
     <section className="dk-section py-24 md:py-32" style={{ background: t.tokens.canvas, color: t.tokens.text }}>
-      <div className="dk-field dk-field--rule" aria-hidden="true" />
+      <div className="dk-field dk-field--dots" aria-hidden="true" />
       <div className="relative mx-auto" style={container}>
         <div className="mx-auto max-w-3xl text-center">
           <div className="text-4xl md:text-6xl">

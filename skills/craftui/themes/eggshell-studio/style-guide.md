@@ -72,11 +72,12 @@
 - **Allowed Slop Patterns (`allowedPatterns`):** None (strict 0-slop enforcement)
 
 ## DECORATION KIT (HERO + CLOSING CTA)
+- Decoration is on by default. Unless the brief asks for a quiet, minimal or plain page, the hero and the closing CTA carry a visible field: anything except `none` and `rule` (`rule` is hairlines only and reads as plain). Do not ask the user to pick; choose from the brief. Visible fields for this theme: grid, panel.
 - Default for this theme: field=grid · headline=plain · proof=window · layout=split
 - Allowed fields: none, grid, panel · Allowed headline treatments: plain, two-tone
 - Decide in order: proof (what the product is) → headline (what the copy says) → field (calmer when the proof is busy) → layout.
 - Full field only twice per page: the hero and the closing CTA, same field. Middle sections use structure only (construction lines, thin grid, panel as a frame).
-- Every choice passes the meaning test: "this is here because the product/brief is ___". If you cannot finish the sentence, use the default or none.
+- Every choice passes the meaning test: "this is here because the product/brief is ___". If you cannot finish the sentence, use the theme default.
 - Write above the hero: {/* decoration: field=<id> (<why, from the brief>) · headline=<id> (<why>) · proof=<id> (<why>) · layout=<id> */}
 - Worked combinations for this theme: Grid (field=grid · headline=two-tone · proof=window · layout=center); People (field=panel · headline=plain · proof=photo-cards · layout=split)
 - This Free Starter pack includes 2 of 6 presets for this theme. Stay inside the allowed lists above; do not recreate other combinations by hand.

@@ -70,11 +70,12 @@
 - **Allowed Slop Patterns (`allowedPatterns`):** None (strict 0-slop enforcement)
 
 ## DECORATION KIT (HERO + CLOSING CTA)
+- This theme has no visible field, so the headline treatment carries the decoration.
 - Default for this theme: field=none · headline=plain · proof=photo-hero · layout=center
 - Allowed fields: none, rule · Allowed headline treatments: plain, serif
 - Decide in order: proof (what the product is) → headline (what the copy says) → field (calmer when the proof is busy) → layout.
 - Full field only twice per page: the hero and the closing CTA, same field. Middle sections use structure only (construction lines, thin grid, panel as a frame).
-- Every choice passes the meaning test: "this is here because the product/brief is ___". If you cannot finish the sentence, use the default or none.
+- Every choice passes the meaning test: "this is here because the product/brief is ___". If you cannot finish the sentence, use the theme default.
 - Write above the hero: {/* decoration: field=<id> (<why, from the brief>) · headline=<id> (<why>) · proof=<id> (<why>) · layout=<id> */}
 - Worked combinations for this theme: Studio (field=none · headline=serif · proof=photo-hero · layout=center); Catalog (field=rule · headline=serif · proof=window · layout=center)
 - This Free Starter pack includes 2 of 5 presets for this theme. Stay inside the allowed lists above; do not recreate other combinations by hand.

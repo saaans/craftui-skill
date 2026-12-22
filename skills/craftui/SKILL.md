@@ -19,7 +19,7 @@ themes. `<skill>` below means this folder.
 |---|---|---|---|---|---|---|
 | `gallery-wall` | Gallery Wall | Light | Gallery Minimal (`gallery`) | Design portfolios, Luxury & hardware brands, Architecture | High-density telemetry dashboards, Discount e-commerce | Studio, Catalog |
 | `eggshell-studio` | Eggshell Studio | Light | Swiss International (`swiss`) | B2B SaaS, Financial ledgers, Architecture & industrial tech | Residential real estate & home buyers, Playful consumer snacks/toys | Grid, People |
-| `obsidian-rail` | Obsidian Rail | Dark | Data Instrument (`instrument`) | Developer tools, Analytics & observability, Fintech & trading | Pet care & consumer lifestyle, Food & hospitality | Construction, Grid |
+| `obsidian-rail` | Obsidian Rail | Dark | Data Instrument (`instrument`) | Developer tools, Analytics & observability, Fintech & trading | Pet care & consumer lifestyle, Food & hospitality | Grid, Notify |
 
 If the user named a theme, use it. Otherwise pick the row whose "Best for" fits the brief. If
 the brief falls under "Avoid for" in every row, say so and suggest the closest one; the other
