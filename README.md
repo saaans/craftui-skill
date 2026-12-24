@@ -1,5 +1,12 @@
 <div align="center">
 
+<a href="https://craftui.design">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/craftui-logo-dark.svg" />
+    <img src="assets/brand/craftui-logo-light.svg" width="248" height="40" alt="craftui.design" />
+  </picture>
+</a>
+
 # craftui skill
 
 Design systems your AI agent can't drift from.
@@ -8,10 +15,32 @@ Design systems your AI agent can't drift from.
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat&amp;logo=github&amp;logoColor=white" alt="MIT License" /></a>
 <a href="https://craftui.design/changelog"><img src="https://img.shields.io/badge/changelog-view-24292f?style=flat" alt="Changelog" /></a>
 
+<br /><br />
+
+<a href="https://craftui.design"><img src="assets/showcase/banner.webp" width="100%" alt="A wall of 20 landing pages, each built from a different craftui theme" /></a>
+
 </div>
 
 The free **Starter** edition of [craftui.design](https://craftui.design): 3 themes with AI rule files, a Shadcn UI
 kit, Decoration Kit presets with hero code, and `craftui check`, packaged as an agent skill.
+
+## Made with craftui themes
+
+Six of 20 sample landing pages, each built header to footer from one craftui theme and its rule pack.
+Same rules, different niche every time.
+
+<p align="center">
+  <img src="assets/showcase/nightfall.webp" width="49%" alt="Nightfall, a music festival page in the Ember Poster theme" />
+  <img src="assets/showcase/casa-lucia.webp" width="49%" alt="Casa Lucia, a trattoria page in the Bistro Table theme" /><br />
+  <img src="assets/showcase/pingwell.webp" width="49%" alt="Pingwell, an API monitoring page in the Signal Lattice theme" />
+  <img src="assets/showcase/commons-club.webp" width="49%" alt="Commons Club, a coworking page in the Clubhouse Social theme" /><br />
+  <img src="assets/showcase/quiet-valley.webp" width="49%" alt="Quiet Valley, a retreat page in the Sunlit Retreat theme" />
+  <img src="assets/showcase/arc-and-line.webp" width="49%" alt="Arc and Line, an architecture studio page in the Eggshell Studio theme" /><br />
+</p>
+
+<p align="center"><b>Ember Poster</b> · <b>Bistro Table</b> · <b>Signal Lattice</b> · <b>Clubhouse Social</b> · <b>Sunlit Retreat</b> · <b>Eggshell Studio</b></p>
+
+<sub>Eggshell Studio is one of the 3 themes in this free starter. The other themes are part of <a href="https://craftui.design">All-Access</a>. Brands, people and numbers on these pages are invented samples.</sub>
 
 ## Decoration presets
 
