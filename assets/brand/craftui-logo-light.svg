@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="40" viewBox="0 0 248 40" role="img" aria-label="craftui.design">
+  <path d="M18.44 5C11.02 5 5 11.02 5 18.44V32.5C5 33.88 6.12 35 7.5 35h10.94V5Z" fill="#141416"/>
+  <path d="M21.56 5H32.5C33.88 5 35 6.12 35 7.5v14.06C35 28.98 28.98 35 21.56 35V5Z" fill="#141416"/>
+  <text x="48" y="28.5" font-family="'Plus Jakarta Sans','Inter',system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" letter-spacing="-0.7"><tspan font-weight="700" fill="#141416">craftui</tspan><tspan font-weight="400" fill="#8E8E93">.design</tspan></text>
+</svg>
